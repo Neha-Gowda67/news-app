@@ -27,3 +27,5 @@ The project contains PHP files for handling different pages and functionalities 
 4. Open your browser.
 5. Visit `http://localhost/news/`.
 
+Name : Neha K A 
+Reg NO : 24UG00365
